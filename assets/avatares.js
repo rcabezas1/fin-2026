@@ -61,6 +61,9 @@
     if (p.reloj) s += trazo('M85 138h9', '#111', 5);
 
     // cabeza
+    // gordito: ensancha el cuerpo (no la cabeza) y añade barriga
+    if (p.gordito) s = `<g transform="translate(60 0) scale(1.4 1) translate(-60 0)">${s}<ellipse cx="60" cy="128" rx="20" ry="19" fill="${ropa}"/></g>`;
+
     // orejas (antes de la cabeza, para que asomen a los lados)
     [30, 90].forEach(x => {
       s += `<ellipse cx="${x}" cy="59" rx="6.5" ry="8.5" fill="${piel}"/>` +
