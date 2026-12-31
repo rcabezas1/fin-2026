@@ -13,10 +13,11 @@ window.PAGINA = {
   avatares: [
     { nombre: "Harold", piel: "#b98058", ropa: "#2b3328", chaqueta: "#6b4a34", pantalon: "#1d2740", perilla: true },
     { nombre: "Tatiana", piel: "#dca37c", pelo: "#4a2c1d", puntas: "#b98a55", ropa: "#17171c", pantalon: "#6b6f52", zapatos: "#e8e0d4", peinado: "largo", tirantes: true, ombligo: true, collar: "oro" },
+    { nombre: "Chaco", piel: "#cf9873", ropa: "#1b1b20", mangas: "#1b1b20", pantalon: "#1b1b20", zapatos: "#9b98a8", gorra: "#2a2a30", reloj: true, andadera: true },
     { nombre: "Kathe", piel: "#c98e68", ropa: "#f7f4ee", chaqueta: "#1b1b22", pantalon: "#17171c", peinado: "largo" },
     { nombre: "John", piel: "#c08460", ropa: "#b9bcc0", pantalon: "#17171c", zapatos: "#c9ccd1", polo: "#8f9398" },
-    { nombre: "Juan", piel: "#d6a07c", pelo: "#2e2018", ropa: "#a9abb0", chaqueta: "#26222a", pantalon: "#3f6390", zapatos: "#f1f1f1", gafas: true },
-    { nombre: "Diana", piel: "#d29c76", ropa: "#17171c", pantalon: "#2c4a6e", peinado: "largo", collar: "oro" }
+    { nombre: "Juan", piel: "#d6a07c", pelo: "#2e2018", ropa: "#a9abb0", chaqueta: "#26222a", pantalon: "#3f6390", zapatos: "#f1f1f1", gafas: true, alto: 1.12 },
+    { nombre: "Diana", piel: "#d29c76", ropa: "#17171c", pantalon: "#2c4a6e", peinado: "largo", collar: "oro", alto: 1.12 }
   ],
   adelante: [
     { nombre: "William", crespos: true, piel: "#e8bd9c", pelo: "#3a3636", ropa: "#17171c", pantalon: "#3b3d44", zapatos: "#4a4a3a", arnes: true, alto: 1.08 },

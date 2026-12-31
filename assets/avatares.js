@@ -136,6 +136,9 @@
       s += [[33,46],[34,34],[42,26],[52,22],[63,21],[74,24],[82,31],[87,42],[43,36],[55,32],[68,32],[78,39]]
         .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="8" fill="${pelo}"/>` + trazo(`M${x - 3} ${y}q3-5 6 0q-1 4-4 2`, 'rgba(255,255,255,.3)', 1.3)).join('');
     }
+    if (p.andadera) {
+      s += trazo('M32 143L24 188M88 143L96 188', '#8d949c', 4) + trazo('M32 143H88', '#c5cbd2', 5) + trazo('M29 162H91', '#d6362f', 5);
+    }
     const alto = Number(p.alto) || 1;
     return `<svg viewBox="0 -22 120 214" aria-hidden="true"><g transform="translate(60 189) scale(${alto}) translate(-60 -189)">${s}</g></svg>`;
   }
