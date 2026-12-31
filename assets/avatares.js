@@ -73,6 +73,14 @@
     }
     if (p.polo) s += forma('M48 96L60 106 55 111ZM72 96L60 106 65 111Z', color(p.polo, '#1d2a44')) + trazo('M60 108v14', color(p.polo, '#1d2a44'), 1.5);
     if (p.estampado) s += [[47,108],[56,122],[70,111],[66,133],[50,135],[73,126]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.2" fill="#e8e8e8"/>`).join('');
+    if (p.mangas) {
+      const m = color(p.mangas, '#f5f5f5');
+      s += trazo('M40 104Q28 122 31 140', m, 10) + trazo('M80 104Q92 122 89 140', m, 10);
+    }
+    if (p.arnes) {
+      s += trazo('M43 142H77', '#2a2a2e', 5) + trazo('M50 143L44 162H57M70 143L76 162H63', '#3a3a40', 3);
+      s += '<rect x="56" y="139" width="8" height="6" rx="1" fill="#e8722c"/>' + trazo('M42 185h11M67 185h11', '#a8c83c', 3);
+    }
     if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
     if (p.texto) s += `<text x="60" y="117" text-anchor="middle" font-size="7" font-weight="bold" font-family="sans-serif" fill="#1d2340">NEW YORK</text>`;
     if (p.canguro) s += trazo('M45 137L75 141', '#15151a', 9);
@@ -148,6 +156,11 @@
     fiesta: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <path d="M30 62q-8 14 2 26t-2 26" fill="none" stroke="#9a8378" stroke-width="1"/><ellipse cx="30" cy="40" rx="18" ry="23" fill="#f3a6b8"/><path d="M290 62q-8 14 2 26t-2 26" fill="none" stroke="#9a8378" stroke-width="1"/><ellipse cx="290" cy="40" rx="18" ry="23" fill="#f3a6b8"/><circle cx="70" cy="38" r="4" fill="#f3a6b8"/><circle cx="88" cy="24" r="4" fill="#f3a6b8"/><circle cx="110" cy="14" r="4" fill="#f3a6b8"/><circle cx="135" cy="8" r="4" fill="#f3a6b8"/><circle cx="160" cy="6" r="4" fill="#f3a6b8"/><circle cx="185" cy="8" r="4" fill="#f3a6b8"/><circle cx="210" cy="14" r="4" fill="#f3a6b8"/><circle cx="232" cy="24" r="4" fill="#f3a6b8"/><circle cx="250" cy="38" r="4" fill="#f3a6b8"/>
       <text x="160" y="62" text-anchor="middle" font-family="cursive" font-size="44" font-weight="bold" fill="#b0643f">2027</text>
+    </svg>`,
+    escalada: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <rect width="320" height="170" rx="14" fill="#f2c318"/>
+      <path d="M0 62h320v10H0Z" fill="#d6362f"/><path d="M62 0h18l90 170h-18ZM190 170l130-78v18l-100 60Z" fill="#3558a8"/>
+      <ellipse cx="30" cy="30" rx="7" ry="5" fill="#8e2f6e" transform="rotate(-15 30 30)"/><ellipse cx="55" cy="95" rx="7" ry="5" fill="#e8722c" transform="rotate(-20 55 95)"/><ellipse cx="80" cy="45" rx="7" ry="5" fill="#2f9e55" transform="rotate(-25 80 45)"/><ellipse cx="105" cy="120" rx="7" ry="5" fill="#fff" transform="rotate(-30 105 120)"/><ellipse cx="125" cy="25" rx="7" ry="5" fill="#c02b4a" transform="rotate(20 125 25)"/><ellipse cx="150" cy="80" rx="7" ry="5" fill="#e8722c" transform="rotate(15 150 80)"/><ellipse cx="178" cy="40" rx="7" ry="5" fill="#8e2f6e" transform="rotate(31 178 40)"/><ellipse cx="205" cy="110" rx="7" ry="5" fill="#2f9e55" transform="rotate(40 205 110)"/><ellipse cx="232" cy="28" rx="7" ry="5" fill="#222" transform="rotate(-41 232 28)"/><ellipse cx="255" cy="88" rx="7" ry="5" fill="#c02b4a" transform="rotate(30 255 88)"/><ellipse cx="282" cy="50" rx="7" ry="5" fill="#fff" transform="rotate(39 282 50)"/><ellipse cx="296" cy="120" rx="7" ry="5" fill="#8e2f6e" transform="rotate(-43 296 120)"/><ellipse cx="40" cy="135" rx="7" ry="5" fill="#2f9e55" transform="rotate(-35 40 135)"/><ellipse cx="250" cy="140" rx="7" ry="5" fill="#222" transform="rotate(-5 250 140)"/>
     </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>
