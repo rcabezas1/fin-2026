@@ -2,7 +2,7 @@
 window.PAGINA = {
   para: "Familia López Barragán",
   de: "Edwin y Paula",
-  color: "#f3a6b8",
+  color: "#a63d57",
   mensaje: [
     "Querida familia: se termina el 2026 y queremos darles las gracias por su cariño y por estar siempre.",
     "Que el 2027 les traiga salud, unión y muchos motivos para celebrar juntos. ¡Feliz año!"

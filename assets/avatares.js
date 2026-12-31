@@ -146,8 +146,8 @@
   // Fondos disponibles para el grupo de cada página
   window.FONDOS = {
     fiesta: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-      <path d="M30 62q-8 14 2 26t-2 26" fill="none" stroke="#ddd" stroke-width="1"/><ellipse cx="30" cy="40" rx="18" ry="23" fill="#f3a6b8"/><path d="M290 62q-8 14 2 26t-2 26" fill="none" stroke="#ddd" stroke-width="1"/><ellipse cx="290" cy="40" rx="18" ry="23" fill="#f3a6b8"/><circle cx="70" cy="38" r="4" fill="#f3a6b8"/><circle cx="88" cy="24" r="4" fill="#f3a6b8"/><circle cx="110" cy="14" r="4" fill="#f3a6b8"/><circle cx="135" cy="8" r="4" fill="#f3a6b8"/><circle cx="160" cy="6" r="4" fill="#f3a6b8"/><circle cx="185" cy="8" r="4" fill="#f3a6b8"/><circle cx="210" cy="14" r="4" fill="#f3a6b8"/><circle cx="232" cy="24" r="4" fill="#f3a6b8"/><circle cx="250" cy="38" r="4" fill="#f3a6b8"/>
-      <text x="160" y="62" text-anchor="middle" font-family="cursive" font-size="44" font-weight="bold" fill="#d99b7c">2027</text>
+      <path d="M30 62q-8 14 2 26t-2 26" fill="none" stroke="#9a8378" stroke-width="1"/><ellipse cx="30" cy="40" rx="18" ry="23" fill="#f3a6b8"/><path d="M290 62q-8 14 2 26t-2 26" fill="none" stroke="#9a8378" stroke-width="1"/><ellipse cx="290" cy="40" rx="18" ry="23" fill="#f3a6b8"/><circle cx="70" cy="38" r="4" fill="#f3a6b8"/><circle cx="88" cy="24" r="4" fill="#f3a6b8"/><circle cx="110" cy="14" r="4" fill="#f3a6b8"/><circle cx="135" cy="8" r="4" fill="#f3a6b8"/><circle cx="160" cy="6" r="4" fill="#f3a6b8"/><circle cx="185" cy="8" r="4" fill="#f3a6b8"/><circle cx="210" cy="14" r="4" fill="#f3a6b8"/><circle cx="232" cy="24" r="4" fill="#f3a6b8"/><circle cx="250" cy="38" r="4" fill="#f3a6b8"/>
+      <text x="160" y="62" text-anchor="middle" font-family="cursive" font-size="44" font-weight="bold" fill="#b0643f">2027</text>
     </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>

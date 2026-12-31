@@ -2,7 +2,7 @@
 window.PAGINA = {
   para: "David y Narde",
   de: "Edwin y Paula",
-  color: "#f4c95d",
+  color: "#a63d57",
   mensaje: [
     "David y Narde: se termina el 2026 y queremos darles las gracias por los momentos compartidos.",
     "Que el 2027 venga lleno de salud, amor y muchos paseos juntos. ¡Feliz año!"

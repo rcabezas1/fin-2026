@@ -2,7 +2,7 @@
 window.PAGINA = {
   para: "Nombre o Pareja",
   de: "Edwin y Paula",
-  color: "#f4c95d",
+  color: "#a63d57",
   mensaje: [
     "Se termina el 2026 y queríamos darte las gracias por estar.",
     "Que el 2027 venga lleno de salud, alegría y muchos momentos juntos."

@@ -1,10 +1,10 @@
-:root { --acento: #f4c95d; }
+:root { --acento: #a63d57; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 [hidden] { display: none !important; }
 body {
   min-height: 100vh; min-height: 100dvh;
-  background: radial-gradient(circle at top, #1d2b64, #0b0d1f 70%);
-  color: #f5f3ee; font: 1.1rem/1.6 Georgia, serif; text-align: center;
+  background: linear-gradient(#fff8ee, #f6e4d3) fixed #f9ecdd;
+  color: #3a2a26; font: 1.1rem/1.6 Georgia, serif; text-align: center;
 }
 .cielo { position: fixed; inset: 0; pointer-events: none; }
 main { display: grid; place-items: center; min-height: 100vh; min-height: 100dvh; padding: 24px; }
@@ -18,7 +18,7 @@ p { margin-bottom: 16px; }
   font: inherit; cursor: pointer; border: 1px solid var(--acento);
   border-radius: 999px; padding: 10px 22px; background: transparent; color: inherit;
 }
-.boton, .deseo.elegido { background: var(--acento); color: #111; }
+.boton, .deseo.elegido { background: var(--acento); color: #fff; }
 .galeria { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px 0; }
 .galeria img { flex: 0 0 85%; aspect-ratio: 4/5; object-fit: cover; border-radius: 16px; scroll-snap-align: center; }
 .deseos { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 24px; }
@@ -43,3 +43,10 @@ p { margin-bottom: 16px; }
 .portada .avatares { margin: 0 0 24px; }
 .avatar { min-width: 0; padding: 0; }
 .avatar svg { overflow: visible; }
+
+/* Borde de los avatares para que no se pierdan sobre el fondo claro */
+.avatar svg {
+  filter: drop-shadow(1px 0 0 #4a342c) drop-shadow(-1px 0 0 #4a342c)
+          drop-shadow(0 1px 0 #4a342c) drop-shadow(0 -1px 0 #4a342c);
+}
+.escena .fondo { opacity: 1; }

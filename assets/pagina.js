@@ -1,6 +1,6 @@
 (() => {
   const P = window.PAGINA;
-  document.documentElement.style.setProperty('--acento', P.color || '#f4c95d');
+  document.documentElement.style.setProperty('--acento', P.color || '#a63d57');
 
   const el = (tag, clase, texto) => {
     const e = document.createElement(tag);
@@ -101,7 +101,7 @@
     chispas = chispas.filter(c => c.vida > 0);
     chispas.forEach(c => {
       c.x += c.vx; c.y += c.vy; c.vy += 0.04; c.vida -= 0.012;
-      ctx.fillStyle = `hsla(${c.tono},90%,65%,${Math.max(c.vida, 0)})`;
+      ctx.fillStyle = `hsla(${c.tono},85%,48%,${Math.max(c.vida, 0)})`;
       ctx.fillRect(c.x, c.y, 3, 3);
     });
     if (chispas.length) requestAnimationFrame(dibujar);
