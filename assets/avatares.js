@@ -116,6 +116,7 @@
       : forma('M30 52Q24 24 46 24L50 17 56 23 64 16 68 23Q96 22 90 52Q82 34 60 38Q38 36 30 52Z', pelo);
     s += `<circle cx="49" cy="57" r="3.2" fill="#222"/><circle cx="71" cy="57" r="3.2" fill="#222"/>`;
     s += forma('M49 68Q60 84 71 68Z', '#fff') + trazo('M49 68Q60 84 71 68Z', '#8a3b3b', 2);
+    if (p.candado) s += trazo('M60 64Q49 62 46 72Q45 85 60 85Q75 85 74 72Q71 62 60 64Z', pelo, 3.6);
     if (p.perilla) s += trazo('M52 80Q60 86 68 80', pelo, 5);
     if (p.gafas) {
       const marco = p.gafas === 'claras' ? '#b98d6a' : '#222';

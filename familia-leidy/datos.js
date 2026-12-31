@@ -10,7 +10,7 @@ window.PAGINA = {
   deseos: ["Salud", "Amor", "Sueños", "Prosperidad"],
   fondo: "globo",
   avatares: [
-    { nombre: "Víctor", piel: "#b57c56", ropa: "#1b1b20", mangas: "#1b1b20", capota: true, pantalon: "#2c4a6e", zapatos: "#e8e8e8", perilla: true, reloj: true },
+    { nombre: "Víctor", piel: "#b57c56", ropa: "#1b1b20", mangas: "#1b1b20", capota: true, pantalon: "#2c4a6e", zapatos: "#e8e8e8", candado: true, reloj: true },
     { nombre: "Leidy", piel: "#dba580", pelo: "#2e1c14", ropa: "#f7f4ee", chaqueta: "#8a6a2f", peluche: "#5f4a22", pantalon: "#23262e", zapatos: "#f1f1f1", peinado: "largo", collar: "oro", alto: 0.96 },
     { nombre: "Coqui", tipo: "perrito", pelaje: "#efe3cc", sueter: "#3f7fc4", rizado: true },
     { nombre: "Milu", tipo: "perrito" },
