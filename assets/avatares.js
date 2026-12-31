@@ -9,13 +9,17 @@
 
   // Perrito sentado, de pelo blanco y suéter
   function dibujarPerrito(p) {
-    const pelaje = color(p.pelaje, '#f4f1ea'), sueter = color(p.sueter, '#cf8f9d');
+    const pelaje = color(p.pelaje, '#f4f1ea'), sueter = p.sinSueter ? pelaje : color(p.sueter, '#cf8f9d');
     const oval = (x, y, rx, ry, c) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}"/>`;
     const borde = '#cbc5ba';
     let s = oval(83, 174, 22, 15, pelaje) + forma('M50 189q0-12 14-10h30v10Z', pelaje);
     s += forma('M34 132Q58 112 80 134Q106 152 100 172Q70 182 40 170Z', sueter);
+    const rizos = (puntos) => puntos.map(([x, y]) => trazo(`M${x - 3} ${y}q3-5 6 0q-1 4-4 2`, '#b9a58a', 1.2)).join('');
+    if (p.sinSueter) s += rizos([[48,142],[62,138],[76,146],[88,158],[56,156],[70,164],[82,172],[94,170],[52,166]]);
+    else {
     s += trazo('M46 152Q70 146 99 164', '#1b1b20', 14) + trazo('M46 144Q72 137 100 156M45 161Q68 156 96 173', '#d6337a', 2.5);
     s += trazo('M62 152h14M69 145v14M64 147l10 10M74 147l-10 10', '#fff', 1.6);
+    }
     s += trazo('M45 160v24M64 166v18', borde, 12) + trazo('M45 160v24M64 166v18', pelaje, 10);
     s += oval(43, 186, 8, 4.5, pelaje) + oval(65, 186, 8, 4.5, pelaje);
     s += trazo('M36 128Q52 138 68 128', sueter, 11);
@@ -24,6 +28,7 @@
     s += oval(50, 114, 15, 11, '#fff');
     s += `<circle cx="39" cy="99" r="5" fill="#1c1a1f"/><circle cx="61" cy="99" r="5" fill="#1c1a1f"/>`;
     s += `<circle cx="40.5" cy="97.5" r="1.5" fill="#fff"/><circle cx="62.5" cy="97.5" r="1.5" fill="#fff"/>`;
+    if (p.sinSueter) s += rizos([[38,80],[50,76],[62,81],[22,108],[20,122],[78,108],[80,122],[46,86],[56,86]]) + trazo('M38 116q-6 8-2 12M62 116q6 8 2 12', '#d8c9ae', 4);
     s += oval(50, 110, 6, 4.5, '#3a3234') + trazo('M50 114v5M43 119q7 5 14 0', '#3a3234', 2);
     return `<svg viewBox="0 -22 120 214" aria-hidden="true">${s}</svg>`;
   }
