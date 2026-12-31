@@ -10,8 +10,8 @@ window.PAGINA = {
   deseos: ["Salud", "Aventuras", "Amor", "Éxitos"],
   fondo: "escalada",
   avatares: [
-    { nombre: "William", crespos: true, piel: "#c98e68", pelo: "#3a3636", ropa: "#17171c", pantalon: "#3b3d44", zapatos: "#4a4a3a", arnes: true, alto: 1.08 },
-    { nombre: "Marce", piel: "#e0ac88", pelo: "#4a2c1d", ropa: "#1d2428", mangas: "#f5f5f5", pantalon: "#17171c", zapatos: "#3a3a30", peinado: "largo", collar: "oro", arnes: true, alto: 0.95 },
+    { nombre: "William", crespos: true, piel: "#e8bd9c", pelo: "#3a3636", ropa: "#17171c", pantalon: "#3b3d44", zapatos: "#4a4a3a", arnes: true, alto: 1.08 },
+    { nombre: "Marce", piel: "#b97c55", pelo: "#4a2c1d", ropa: "#1d2428", mangas: "#f5f5f5", pantalon: "#17171c", zapatos: "#3a3a30", peinado: "largo", collar: "oro", arnes: true, alto: 0.95 },
     { nombre: "Edwin", piel: "#c98e68", ropa: "#f5f5f5", pantalon: "#17171c", zapatos: "#3a3a30", gafas: true, perilla: true, arnes: true, alto: 0.96 },
     { nombre: "Paula", piel: "#dfa985", ropa: "#17171c", pantalon: "#17171c", zapatos: "#3a3a30", peinado: "largo", collar: "oro", reloj: true, arnes: true, alto: 0.93 },
     { nombre: "Diana", piel: "#e3b290", pelo: "#3b2418", ropa: "#f7f4ee", mangas: "#f7f4ee", pantalon: "#17171c", zapatos: "#3a3a30", peinado: "recogido", arnes: true },
