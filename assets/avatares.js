@@ -129,6 +129,10 @@
       s += forma('M60 27Q34 4 32 22Q32 42 60 31ZM60 27Q86 4 88 22Q88 42 60 31Z', '#ee6fa8') + '<circle cx="60" cy="28" r="6" fill="#d9528d"/>';
       s += [[40, 20], [46, 31], [80, 20], [74, 31]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.5" fill="#fff"/>`).join('');
     }
+    if (p.crespos) {
+      s += [[33,46],[34,34],[42,26],[52,22],[63,21],[74,24],[82,31],[87,42],[43,36],[55,32],[68,32],[78,39]]
+        .map(([x, y]) => `<circle cx="${x}" cy="${y}" r="8" fill="${pelo}"/>` + trazo(`M${x - 3} ${y}q3-5 6 0q-1 4-4 2`, 'rgba(255,255,255,.3)', 1.3)).join('');
+    }
     const alto = Number(p.alto) || 1;
     return `<svg viewBox="0 -22 120 214" aria-hidden="true"><g transform="translate(60 189) scale(${alto}) translate(-60 -189)">${s}</g></svg>`;
   }
