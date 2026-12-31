@@ -16,14 +16,19 @@
   // Portada
   const portada = el('section', 'portada');
   const abrir = el('button', 'boton', 'Abrir mensaje ✨');
-  portada.append(el('p', 'sobre', 'Para'), el('h1', '', P.para), abrir);
+  portada.append(crearAvatares(REMITENTES), el('p', 'sobre', 'Para'), el('h1', '', P.para), abrir);
 
   // Carta
   const carta = el('section', 'carta');
   carta.hidden = true;
   const cuenta = el('p', 'cuenta');
   carta.append(cuenta, el('h2', '', P.para));
-  if (P.avatares?.length) carta.append(crearAvatares(P.avatares));
+  if (P.avatares?.length) {
+    const escena = el('div', 'escena');
+    if (FONDOS[P.fondo]) escena.innerHTML = FONDOS[P.fondo];
+    escena.append(crearAvatares(P.avatares));
+    carta.append(escena);
+  }
   P.mensaje.forEach(t => carta.append(el('p', '', t)));
 
   if (P.fotos?.length) {

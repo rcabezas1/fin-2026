@@ -36,3 +36,10 @@ p { margin-bottom: 16px; }
   50% { transform: translateY(-35px) scale(.95, 1.05); }
   85% { transform: scale(1.06, .94); }
 }
+
+.escena { position: relative; margin: 24px 0; }
+.escena .fondo { display: block; width: 100%; margin-bottom: -60px; opacity: .8; }
+.escena .avatares { position: relative; margin: 0; }
+.portada .avatares { margin: 0 0 24px; }
+.avatar { min-width: 0; padding: 0; }
+.avatar svg { overflow: visible; }

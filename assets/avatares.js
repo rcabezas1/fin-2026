@@ -1,43 +1,115 @@
 // Componente común: grupo de avatares SVG que saltan al hacer clic
-window.crearAvatares = (personas) => {
+(() => {
   const color = (v, def) => /^#[0-9a-f]{3,8}$/i.test(v) ? v : def;
+  const trazo = (d, c, w) =>
+    `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const forma = (d, c) => `<path d="${d}" fill="${c}"/>`;
+  const rosa = (x, y) => `<circle cx="${x}" cy="${y}" r="5" fill="#8e1230"/>` +
+    trazo(`M${x - 2} ${y}q2-3 4 0q-2 3-3 1`, '#d9486a', 1);
 
   function dibujar(p) {
-    const piel = color(p.piel, '#e0ac85'), pelo = color(p.pelo, '#3b2618'),
-          ropa = color(p.ropa, '#4f7cff');
-    const largo = p.peinado === 'largo', calvo = p.peinado === 'calvo';
-    return `<svg viewBox="0 0 120 190" aria-hidden="true">
-      ${largo ? `<path d="M27 58Q22 10 60 12Q98 10 93 58L97 108H23Z" fill="${pelo}"/>` : ''}
-      <path d="M43 140h13v40H43zM64 140h13v40H64z" fill="#2b2f45"/>
-      <path d="M38 180h19v8H38zM63 180h19v8H63z" fill="#111"/>
-      <path d="M28 146Q28 95 60 95T92 146Z" fill="${ropa}"/>
-      <path d="M52 82h16v18Q60 107 52 100Z" fill="${piel}"/>
-      <circle cx="60" cy="56" r="32" fill="${piel}"/>
-      ${calvo ? '' : `<path d="M28 56Q24 18 60 20Q96 18 92 56Q80 34 60 38Q38 36 28 56Z" fill="${pelo}"/>`}
-      ${p.barba ? `<path d="M31 62Q36 94 60 92T89 62Q78 78 60 74Q42 78 31 62Z" fill="${pelo}"/>` : ''}
-      <circle cx="49" cy="57" r="3.5" fill="#222"/><circle cx="71" cy="57" r="3.5" fill="#222"/>
-      ${p.gafas ? '<g fill="none" stroke="#222" stroke-width="2.5"><circle cx="49" cy="57" r="9"/><circle cx="71" cy="57" r="9"/><path d="M58 57h4"/></g>' : ''}
-      <path d="M49 70Q60 81 71 70" fill="none" stroke="#7a2e2e" stroke-width="3" stroke-linecap="round"/>
-    </svg>`;
+    const piel = color(p.piel, '#d9a074'), pelo = color(p.pelo, '#1d1412'),
+          ropa = color(p.ropa, '#4f7cff'), pantalon = color(p.pantalon, '#2b2f45'),
+          zapatos = color(p.zapatos, '#111111');
+    const largo = p.peinado === 'largo';
+    let s = '';
+
+    if (p.capa) s += forma('M34 96Q60 88 86 96L104 180Q60 192 14 184Z', '#ee8632');
+    if (largo) s += forma('M29 56Q22 12 60 14Q98 12 91 56L96 122Q80 128 74 108H46Q40 128 24 122Z', pelo);
+
+    // piernas y zapatos
+    if (p.corto) s += forma('M45 150h11v30H45zM64 150h11v30H64z', piel) + forma('M42 138h36l1 24H63l-3-12-3 12H41Z', pantalon);
+    else s += forma('M43 138h34l-1 42H63l-3-28-3 28H44Z', pantalon);
+    s += forma('M38 189q0-11 19-10v10ZM63 189v-10q19-1 19 10Z', zapatos);
+
+    // brazos y torso
+    const manga = p.abrigo || p.capa ? ropa : piel;
+    s += trazo('M40 104Q28 122 31 143', manga, 9) + trazo('M80 104Q92 122 89 143', manga, 9);
+    s += `<circle cx="31" cy="146" r="5" fill="${piel}"/><circle cx="89" cy="146" r="5" fill="${piel}"/>`;
+    if (!p.abrigo && !p.capa && !p.tirantes) s += trazo('M41 103L34 119', ropa, 12) + trazo('M79 103L86 119', ropa, 12);
+    s += forma('M52 80h16v20H52Z', piel);
+    if (p.tirantes) s += forma('M42 98Q60 94 78 98L76 143H44Z', piel) + forma('M44 108Q60 116 76 108V143H44Z', ropa) + trazo('M48 110L50 96M72 110L70 96', ropa, 3);
+    else s += forma('M39 101Q60 90 81 101L77 143H43Z', ropa);
+
+    // prendas
+    if (p.abrigo) {
+      s += forma('M52 96h16L63 150H57Z', '#f7f4ee');
+      s += forma('M43 100L57 104 55 143 36 172Z', ropa) + forma('M77 100L63 104 65 143 86 176Z', ropa);
+      s += trazo('M55 143L36 172M65 143L86 176', '#e8c14a', 2);
+    }
+    if (p.capa) {
+      s += forma('M42 99Q50 95 54 97L34 178 17 183Z', '#f7973f');
+      s += forma('M43 136h34v9H43Z', '#f7973f') + trazo('M60 99v26M56 101l-2 20', '#000', 1.2) + rosa(78, 106);
+    }
+    if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
+    if (p.texto) s += `<text x="60" y="117" text-anchor="middle" font-size="7" font-weight="bold" font-family="sans-serif" fill="#1d2340">NEW YORK</text>`;
+    if (p.canguro) s += trazo('M45 137L75 141', '#15151a', 9);
+    if (p.collar === 'colores') s += trazo('M49 98Q60 113 71 98', '#c92a6a', 3) + trazo('M50 101Q60 119 70 101', '#5b3fa8', 3) + trazo('M51 104Q60 124 69 104', '#2bb5b0', 3);
+    if (p.collar === 'oro') s += trazo('M51 96Q60 108 69 96', '#e8c14a', 1.8);
+    if (p.bolso) s += trazo('M44 100L34 140', '#c9c9c9', 1.5) + forma('M26 136h16l-2 18H28Z', '#15151a');
+    if (p.tatuaje) s += trazo('M84 108q6 3 1 7t2 8', '#2f4a4a', 2);
+    if (p.reloj) s += trazo('M85 138h9', '#111', 5);
+
+    // cabeza
+    s += `<circle cx="60" cy="56" r="30" fill="${piel}"/>`;
+    s += largo ? forma('M30 58Q26 22 60 24Q94 22 90 58Q78 34 62 28Q52 44 30 58Z', pelo)
+      : forma('M30 52Q24 24 46 24L50 17 56 23 64 16 68 23Q96 22 90 52Q82 34 60 38Q38 36 30 52Z', pelo);
+    s += `<circle cx="49" cy="57" r="3.2" fill="#222"/><circle cx="71" cy="57" r="3.2" fill="#222"/>`;
+    s += forma('M49 68Q60 84 71 68Z', '#fff') + trazo('M49 68Q60 84 71 68Z', '#8a3b3b', 2);
+    if (p.perilla) s += trazo('M52 80Q60 86 68 80', pelo, 5);
+    if (p.gafas) {
+      const marco = p.gafas === 'claras' ? '#b98d6a' : '#222';
+      s += `<g fill="rgba(150,180,220,.2)" stroke="${marco}" stroke-width="2.3"><rect x="39" y="49" width="19" height="15" rx="6"/><rect x="62" y="49" width="19" height="15" rx="6"/></g>` + trazo('M58 55h4', marco, 2);
+    }
+    if (p.tiara) s += forma('M39 29L43 15 50 24 60 8 70 24 77 15 81 29Q60 20 39 29Z', '#e9eef7') + '<circle cx="60" cy="18" r="2.5" fill="#8fd3ff"/>';
+    if (p.zorro) {
+      s += forma('M32 24L30-18 52 8ZM88 24L90-18 68 8Z', '#fff');
+      s += forma('M36 14L34-9 46 8ZM84 14L86-9 74 8Z', '#e8a57c');
+      s += forma('M26 32L38 6 60 0 82 6 94 32 76 42 60 46 44 42Z', '#e8a57c');
+      s += forma('M26 32L48 24 60 30 72 24 94 32 76 42 60 46 44 42Z', '#fff');
+      s += forma('M40 20l10 2-6 4ZM80 20l-10 2 6 4ZM55 41h10l-5 6Z', '#222');
+    }
+    return `<svg viewBox="0 -22 120 214" aria-hidden="true">${s}</svg>`;
   }
 
-  const grupo = document.createElement('div');
-  grupo.className = 'avatares';
-  personas.forEach(p => {
-    const b = document.createElement('button');
-    b.className = 'avatar';
-    b.setAttribute('aria-label', 'Hacer saltar a ' + p.nombre);
-    b.innerHTML = dibujar(p);
-    const nombre = document.createElement('span');
-    nombre.textContent = p.nombre;
-    b.append(nombre);
-    b.onclick = () => {
-      b.classList.remove('salta');
-      void b.offsetWidth; // reinicia la animación
-      b.classList.add('salta');
-    };
-    b.addEventListener('animationend', () => b.classList.remove('salta'));
-    grupo.append(b);
-  });
-  return grupo;
-};
+  window.crearAvatares = (personas) => {
+    const grupo = document.createElement('div');
+    grupo.className = 'avatares';
+    personas.forEach((p, i) => {
+      const b = document.createElement('button');
+      b.className = 'avatar';
+      b.setAttribute('aria-label', 'Hacer saltar a ' + (p.nombre || 'la persona ' + (i + 1)));
+      b.innerHTML = dibujar(p);
+      if (p.nombre) {
+        const nombre = document.createElement('span');
+        nombre.textContent = p.nombre;
+        b.append(nombre);
+      }
+      b.onclick = () => {
+        b.classList.remove('salta');
+        void b.offsetWidth; // reinicia la animación
+        b.classList.add('salta');
+      };
+      b.addEventListener('animationend', () => b.classList.remove('salta'));
+      grupo.append(b);
+    });
+    return grupo;
+  };
+
+  // Quienes envían: aparecen en la portada de todas las páginas
+  window.REMITENTES = [
+    { nombre: 'Edwin', piel: '#c98e68', ropa: '#17171c', pantalon: '#15151a', capa: true, zorro: true, gafas: true, perilla: true },
+    { nombre: 'Paula', piel: '#dfa985', ropa: '#1f9a55', pantalon: '#f4f2ee', zapatos: '#f1f1f1', peinado: 'largo', abrigo: true, bufanda: true, tiara: true }
+  ];
+
+  // Fondos disponibles para el grupo de cada página
+  window.FONDOS = {
+    alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>
+      <path d="M32 45V22h12v23ZM51 45V16h12v29ZM70 45V20h12v25ZM89 45V12h12v33ZM106 45V22h12v23ZM150 100V70h24v30ZM262 100V72h16v28Z"/></g>
+      <g fill="#56627e"><path d="M146 70L162 30 178 70ZM180 100L198 48 216 100ZM120 100L140 80H266L290 100ZM258 72L270 38 282 72Z"/></g>
+      <path d="M95 12V0" stroke="#ddd"/><path d="M95 0h18v11H95Z" fill="#c8202c"/><path d="M95 3h18v5H95Z" fill="#f4c430"/>
+      <g fill="#5a4630"><path d="M55 70h7v12h-7ZM88 70h7v12h-7ZM55 105h7v12h-7ZM88 105h7v12h-7ZM150 120h8v14h-8ZM190 120h8v14h-8ZM230 120h8v14h-8Z"/></g>
+    </svg>`
+  };
+})();

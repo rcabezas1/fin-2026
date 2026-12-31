@@ -8,5 +8,7 @@ Mensajes de fin de año con GitHub Pages, una página por persona o pareja.
 3. Define los `avatares` (piel, pelo, ropa, peinado `corto`/`largo`/`calvo`, barba, gafas).
 4. Si hay fotos, ponlas en la misma carpeta y añádelas en `fotos`.
 
+Los avatares de la portada (quienes envían) están en `REMITENTES`, en `assets/avatares.js`.
+
 El diseño y las funciones comunes están en `assets/`.
 El repositorio es público: no incluyas datos privados.
