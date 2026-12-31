@@ -1,0 +1,11 @@
+# fin-2026
+
+Mensajes de fin de año con GitHub Pages, una página por persona o pareja.
+
+## Crear una página
+1. Copia la carpeta `ejemplo` con otro nombre (ej. `ana-y-luis`).
+2. Edita `window.PAGINA` en su `index.html`.
+3. Si hay fotos, ponlas en la misma carpeta y añádelas en `fotos`.
+
+El diseño y las funciones comunes están en `assets/`.
+El repositorio es público: no incluyas datos privados.
