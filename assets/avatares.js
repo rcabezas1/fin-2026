@@ -134,7 +134,7 @@
       const g = color(p.gorra, '#6b2430');
       s += forma('M30 42Q32 12 60 14Q88 12 90 42Q60 32 30 42Z', g) + forma('M34 39Q60 30 86 39L82 45Q60 37 38 45Z', g);
     }
-    if (p.aro) s += '<ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#f2b705" stroke-width="5"/><ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#fff3b0" stroke-width="1.5"/>';
+    if (p.aro) s += `<g transform="translate(0 ${p.peinado === 'recogido' ? -10 : 0})">` + '<ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#f2b705" stroke-width="5"/><ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#fff3b0" stroke-width="1.5"/>' + '</g>';
     if (p.falda) s += forma('M45 137h30L88 166Q60 173 32 166Z', color(p.falda, '#f2b8d0'));
     if (p.mono) {
       s += forma('M60 27Q34 4 32 22Q32 42 60 31ZM60 27Q86 4 88 22Q88 42 60 31Z', '#ee6fa8') + '<circle cx="60" cy="28" r="6" fill="#d9528d"/>';

@@ -11,7 +11,7 @@ window.PAGINA = {
   fondo: "campo",
   mismoTamano: true,
   nube: [
-    { nombre: "Gloria", piel: "#c48a68", pelo: "#3a3436", ropa: "#1b1b20", pantalon: "#23262e", estampado: true, aro: true },
+    { nombre: "Gloria", piel: "#c48a68", pelo: "#3a3436", ropa: "#1b1b20", pantalon: "#23262e", estampado: true, peinado: "recogido", aro: true },
     { nombre: "Henry", piel: "#cf9470", ropa: "#f5f5f5", chaqueta: "#c4b393", pantalon: "#2c4a6e", aro: true }
   ],
   avatares: [
