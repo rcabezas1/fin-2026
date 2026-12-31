@@ -74,7 +74,10 @@
   }
 
   carta.append(el('p', 'firma', 'Con cariño, ' + P.de));
-  if (P.mismoTamano) carta.classList.add('iguales');
+  if (P.mismoTamano) {
+    carta.classList.add('iguales');
+    carta.style.setProperty('--por-fila', Math.max(7, P.avatares.length, P.adelante?.length || 0));
+  }
   main.append(portada, carta);
 
   abrir.onclick = () => {

@@ -12,6 +12,7 @@ window.PAGINA = {
   mismoTamano: true,
   avatares: [
     { nombre: "Harold", piel: "#b98058", ropa: "#2b3328", chaqueta: "#6b4a34", pantalon: "#1d2740", perilla: true },
+    { nombre: "Aurora", piel: "#d5a07a", pelo: "#2e1a14", ropa: "#2a2a30", chaqueta: "#4f6d96", pantalon: "#2c3f5e", peinado: "largo", collar: "oro" },
     { nombre: "Tatiana", piel: "#dca37c", pelo: "#4a2c1d", puntas: "#b98a55", ropa: "#17171c", pantalon: "#6b6f52", zapatos: "#e8e0d4", peinado: "largo", tirantes: true, ombligo: true, collar: "oro" },
     { nombre: "Chaco", piel: "#cf9873", ropa: "#1b1b20", mangas: "#1b1b20", pantalon: "#1b1b20", zapatos: "#9b98a8", gorra: "#2a2a30", reloj: true, andadera: true },
     { nombre: "Kathe", piel: "#c98e68", ropa: "#f7f4ee", chaqueta: "#1b1b22", pantalon: "#17171c", peinado: "largo" },

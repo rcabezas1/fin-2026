@@ -64,7 +64,7 @@ p { margin-bottom: 16px; }
 .nube .avatar { max-width: 80px; font-size: .8rem; }
 
 /* Todos los avatares del mismo ancho, sin importar cuántos haya por fila */
-.iguales .avatares .avatar { flex: none; width: calc((min(100vw, 568px) - 48px) / 7); max-width: none; font-size: .72rem; }
+.iguales .avatares .avatar { flex: none; width: calc((min(100vw, 568px) - 48px) / var(--por-fila, 7)); max-width: none; font-size: .72rem; }
 
 /* Fondos que se ven completos, sin quedar detrás del grupo */
 .escena .fondo.completo { margin: 0 auto 4px; width: 88%; }
