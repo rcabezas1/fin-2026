@@ -4,7 +4,7 @@ window.PAGINA = {
   de: "Edwin y Paula",
   color: "#a63d57",
   mensaje: [
-    "Combo: se termina el 2026 y queremos darles las gracias por las risas, los planes y la buena compañía.",
+    "Amigos: se termina el 2026 y queremos darles las gracias por las risas, los planes y la buena compañía.",
     "Que el 2027 venga con salud, muchos viajes y más motivos para juntarnos. ¡Feliz año!"
   ],
   deseos: ["Salud", "Amistad", "Viajes", "Rumba"],
