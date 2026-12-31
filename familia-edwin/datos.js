@@ -4,8 +4,8 @@ window.PAGINA = {
   de: "Edwin y Paula",
   color: "#a63d57",
   mensaje: [
-    "Querida familia: se termina el 2026 y los tenemos muy presentes, a quienes abrazamos y a quienes llevamos en el corazón.",
-    "Que el 2027 nos traiga salud, unión y muchos motivos para volver a reunirnos. ¡Feliz año!"
+    "Querida familia: se termina el 2026 y damos gracias porque tenemos angelitos en el cielo que nos están cuidando.",
+    "Que Dios nos acompañe durante todo este año que comienza, con salud, unión y amor. ¡Feliz 2027!"
   ],
   deseos: ["Salud", "Unión", "Amor", "Bendiciones"],
   fondo: "campo",
