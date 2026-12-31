@@ -28,7 +28,9 @@ window.PAGINA = {
     { nombre: "Eli", piel: "#e8b795", pelo: "#3b2418", ropa: "#f9c9dc", falda: "#f2b8d0", pantalon: "#f4f2ee", zapatos: "#f4f2ee", peinado: "largo", mono: true, alto: 0.72 },
     { nombre: "Sergio", piel: "#c98e68", ropa: "#1f2a48", pantalon: "#23262e" },
     { nombre: "Alejandra", piel: "#e6b695", ropa: "#17171c", pantalon: "#8fb0d6", peinado: "largo", gafas: "claras", reloj: true },
-    { nombre: "Sebastián", piel: "#c48a62", ropa: "#17171c", pantalon: "#2c4a6e" }
+    { nombre: "Sebastián", piel: "#c48a62", ropa: "#17171c", pantalon: "#2c4a6e" },
+    { nombre: "Julián", piel: "#c08460", ropa: "#f8f8f8", chaqueta: "#17171c", corbata: "#6b2a6e", estola: true, pantalon: "#15151a" },
+    { nombre: "María José", piel: "#cc936c", ropa: "#17171c", pantalon: "#17171c", falda: "#1d1d24", peinado: "largo", corto: true, tirantes: true }
   ],
   fotos: []
 };

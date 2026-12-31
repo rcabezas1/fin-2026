@@ -83,6 +83,8 @@
     }
     if (p.manchas) s += [[47,108],[56,120],[70,110],[65,130],[50,136],[73,124],[60,104]].map(([x, y]) => trazo(`M${x - 2} ${y}q2-3 4 0m-3 3h3`, '#111', 1.6)).join('');
     if (p.franja) s += forma('M42 122H78L77 143H43Z', color(p.franja, '#9a9a9a'));
+    if (p.corbata) s += forma('M57 99h6l2 26-5 6-5-6Z', color(p.corbata, '#6b2a6e'));
+    if (p.estola) s += trazo('M49 98L48 140M71 98L72 140', '#b89a4a', 9) + trazo('M49 98L48 140M71 98L72 140', '#fbf3da', 6.5);
     if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
     if (p.texto) s += `<text x="60" y="117" text-anchor="middle" font-size="7" font-weight="bold" font-family="sans-serif" fill="#1d2340">NEW YORK</text>`;
     if (p.canguro) s += trazo('M45 137L75 141', '#15151a', 9);
