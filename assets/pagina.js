@@ -58,7 +58,13 @@
     const lista = el('div', 'deseos');
     P.deseos.forEach(d => {
       const b = el('button', 'deseo', d);
-      b.onclick = () => { b.classList.add('elegido'); estallar(); };
+      b.onclick = () => {
+        b.classList.add('elegido');
+        estallar();
+        // Salta un avatar al azar
+        const avatares = carta.querySelectorAll('.avatar');
+        if (avatares.length) avatares[Math.floor(Math.random() * avatares.length)].click();
+      };
       lista.append(b);
     });
     carta.append(el('p', 'ayuda', 'Toca tus deseos para 2027'), lista);
