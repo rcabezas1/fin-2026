@@ -104,7 +104,7 @@
         trazo(`M${x < 60 ? 29 : 91} 55q${x < 60 ? -5 : 5} 4 0 8`, 'rgba(90,40,20,.35)', 1.5);
     });
     s += `<circle cx="60" cy="56" r="30" fill="${piel}"/>`;
-    s += largo ? forma('M30 58Q26 22 60 24Q94 22 90 58Q78 34 62 28Q52 44 30 58Z', pelo)
+    if (p.peinado !== 'calvo') s += largo ? forma('M30 58Q26 22 60 24Q94 22 90 58Q78 34 62 28Q52 44 30 58Z', pelo)
       : forma('M30 52Q24 24 46 24L50 17 56 23 64 16 68 23Q96 22 90 52Q82 34 60 38Q38 36 30 52Z', pelo);
     s += `<circle cx="49" cy="57" r="3.2" fill="#222"/><circle cx="71" cy="57" r="3.2" fill="#222"/>`;
     s += forma('M49 68Q60 84 71 68Z', '#fff') + trazo('M49 68Q60 84 71 68Z', '#8a3b3b', 2);

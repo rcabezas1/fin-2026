@@ -19,7 +19,7 @@ window.PAGINA = {
     { nombre: "Edwin", piel: "#c98e68", ropa: "#17171c", pantalon: "#2c4a6e", gafas: true, perilla: true, tatuaje: true, reloj: true },
     { nombre: "Milu", tipo: "perrito" },
     { nombre: "Viviana", piel: "#d39a74", pelo: "#3b2418", ropa: "#4f5a45", pantalon: "#2c4a6e", peinado: "largo", manchas: true },
-    { nombre: "Martín", piel: "#d6a07c", ropa: "#f5f5f5", pantalon: "#2c4a6e", gafas: true, gorra: "#6b2430" },
+    { nombre: "Martín", piel: "#d6a07c", ropa: "#f5f5f5", pantalon: "#2c4a6e", gafas: true, peinado: "calvo" },
     { nombre: "Rafael", piel: "#c58e6c", pelo: "#a9a9ad", ropa: "#f3f1ec", franja: "#9a9a9a", mangas: "#f3f1ec", pantalon: "#23262e" },
     { nombre: "Cristina", piel: "#c08662", ropa: "#1f2a48", pantalon: "#23262e", peinado: "recogido" }
   ],
