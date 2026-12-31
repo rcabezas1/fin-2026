@@ -51,6 +51,11 @@
     if (p.reloj) s += trazo('M85 138h9', '#111', 5);
 
     // cabeza
+    // orejas (antes de la cabeza, para que asomen a los lados)
+    [30, 90].forEach(x => {
+      s += `<ellipse cx="${x}" cy="59" rx="6.5" ry="8.5" fill="${piel}"/>` +
+        trazo(`M${x < 60 ? 29 : 91} 55q${x < 60 ? -5 : 5} 4 0 8`, 'rgba(90,40,20,.35)', 1.5);
+    });
     s += `<circle cx="60" cy="56" r="30" fill="${piel}"/>`;
     s += largo ? forma('M30 58Q26 22 60 24Q94 22 90 58Q78 34 62 28Q52 44 30 58Z', pelo)
       : forma('M30 52Q24 24 46 24L50 17 56 23 64 16 68 23Q96 22 90 52Q82 34 60 38Q38 36 30 52Z', pelo);
@@ -59,7 +64,7 @@
     if (p.perilla) s += trazo('M52 80Q60 86 68 80', pelo, 5);
     if (p.gafas) {
       const marco = p.gafas === 'claras' ? '#b98d6a' : '#222';
-      s += `<g fill="rgba(150,180,220,.2)" stroke="${marco}" stroke-width="2.3"><rect x="39" y="49" width="19" height="15" rx="6"/><rect x="62" y="49" width="19" height="15" rx="6"/></g>` + trazo('M58 55h4', marco, 2);
+      s += `<g fill="rgba(150,180,220,.2)" stroke="${marco}" stroke-width="2.3"><rect x="39" y="49" width="19" height="15" rx="6"/><rect x="62" y="49" width="19" height="15" rx="6"/></g>` + trazo('M58 55h4M39 55L31 57M81 55L89 57', marco, 2);
     }
     if (p.tiara) s += forma('M39 29L43 15 50 24 60 8 70 24 77 15 81 29Q60 20 39 29Z', '#e9eef7') + '<circle cx="60" cy="18" r="2.5" fill="#8fd3ff"/>';
     if (p.zorro) {
