@@ -26,6 +26,11 @@
   if (P.avatares?.length) {
     const escena = el('div', 'escena');
     if (FONDOS[P.fondo]) escena.innerHTML = FONDOS[P.fondo];
+    if (P.nube?.length) { // quienes nos acompañan desde el cielo
+      const nube = el('div', 'nube');
+      nube.append(crearAvatares(P.nube));
+      carta.append(nube);
+    }
     const grupo = crearAvatares(P.avatares);
     if (P.avatares.length > 6) grupo.classList.add('muchos');
     escena.append(grupo);
