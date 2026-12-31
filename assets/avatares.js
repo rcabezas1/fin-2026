@@ -211,7 +211,6 @@
     </svg>`,
     campo: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <path d="M0 24L160 2 320 24v12L160 14 0 36Z" fill="#c9a26a"/><path d="M22 30h10v140H22ZM288 30h10v140h-10Z" fill="#c9a26a"/>
-      <ellipse cx="75" cy="92" rx="16" ry="10" fill="#8fb573"/><ellipse cx="95" cy="78" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="115" cy="95" rx="16" ry="10" fill="#8fb573"/><ellipse cx="205" cy="90" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="228" cy="76" rx="16" ry="10" fill="#8fb573"/><ellipse cx="248" cy="94" rx="16" ry="10" fill="#6f9c5a"/><path d="M65 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="65" cy="48" rx="17" ry="21" fill="#e0ae2c"/><path d="M255 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="255" cy="48" rx="17" ry="21" fill="#e0ae2c"/>
     </svg>`,
     globo: `<svg class="fondo completo" viewBox="0 0 320 196" aria-hidden="true">
       <path d="M160 6C65 6 65 100 138 150H182C255 100 255 6 160 6Z" fill="#c8264a"/><path d="M160 6C78 6 78 100 141 150H179C242 100 242 6 160 6Z" fill="#1f9a86"/><path d="M160 6C92 6 92 100 144 150H176C228 100 228 6 160 6Z" fill="#8cc63f"/><path d="M160 6C106 6 106 100 147 150H173C214 100 214 6 160 6Z" fill="#e8722c"/><path d="M160 6C120 6 120 100 151 150H169C200 100 200 6 160 6Z" fill="#d6337a"/><path d="M160 6C134 6 134 100 154 150H166C186 100 186 6 160 6Z" fill="#2b6cb8"/><path d="M160 6C149 6 149 100 157 150H163C171 100 171 6 160 6Z" fill="#f2c318"/>
