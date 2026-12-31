@@ -23,6 +23,7 @@
   carta.hidden = true;
   const cuenta = el('p', 'cuenta');
   carta.append(cuenta, el('h2', '', P.para));
+  if (P.avatares?.length) carta.append(crearAvatares(P.avatares));
   P.mensaje.forEach(t => carta.append(el('p', '', t)));
 
   if (P.fotos?.length) {

@@ -23,3 +23,16 @@ p { margin-bottom: 16px; }
 .galeria img { flex: 0 0 85%; aspect-ratio: 4/5; object-fit: cover; border-radius: 16px; scroll-snap-align: center; }
 .deseos { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 24px; }
 .firma { margin-top: 24px; font-style: italic; }
+
+.avatares { display: flex; justify-content: center; align-items: flex-end; margin: 40px 0 24px; }
+.avatar {
+  flex: 1; max-width: 130px; background: none; border: 0; color: inherit;
+  font: inherit; font-size: .9rem; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.avatar svg { display: block; width: 100%; }
+.avatar.salta svg { animation: salto .6s ease-out; transform-origin: bottom; }
+@keyframes salto {
+  15% { transform: scale(1.08, .9); }
+  50% { transform: translateY(-35px) scale(.95, 1.05); }
+  85% { transform: scale(1.06, .94); }
+}
