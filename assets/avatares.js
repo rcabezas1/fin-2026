@@ -17,6 +17,9 @@
     if (p.capa) s += forma('M34 96Q60 88 86 96L104 180Q60 192 14 184Z', '#ee8632');
     if (largo) s += forma('M29 56Q22 12 60 14Q98 12 91 56L96 122Q80 128 74 108H46Q40 128 24 122Z', pelo);
 
+    if (largo && p.puntas) s += forma('M30 66L24 122Q34 127 43 116L44 80ZM90 66L96 122Q86 127 77 116L76 80Z', color(p.puntas, '#c9a064'));
+    if (p.peinado === 'recogido') s += `<circle cx="60" cy="28" r="17" fill="${pelo}"/>`;
+
     // piernas y zapatos
     if (p.corto) s += forma('M45 150h11v30H45zM64 150h11v30H64z', piel) + forma('M42 138h36l1 24H63l-3-12-3 12H41Z', pantalon);
     else s += forma('M43 138h34l-1 42H63l-3-28-3 28H44Z', pantalon);
@@ -41,6 +44,13 @@
       s += forma('M42 99Q50 95 54 97L34 178 17 183Z', '#f7973f');
       s += forma('M43 136h34v9H43Z', '#f7973f') + trazo('M60 99v26M56 101l-2 20', '#000', 1.2) + rosa(78, 106);
     }
+    if (p.chaqueta) {
+      const c = color(p.chaqueta, '#3d4148');
+      s += forma('M39 101L53 96 55 145H41Z', c) + forma('M81 101L67 96 65 145H79Z', c);
+      s += trazo('M40 104Q28 122 31 140', c, 10) + trazo('M80 104Q92 122 89 140', c, 10);
+    }
+    if (p.polo) s += forma('M48 96L60 106 55 111ZM72 96L60 106 65 111Z', color(p.polo, '#1d2a44')) + trazo('M60 108v14', color(p.polo, '#1d2a44'), 1.5);
+    if (p.estampado) s += [[47,108],[56,122],[70,111],[66,133],[50,135],[73,126]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.2" fill="#e8e8e8"/>`).join('');
     if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
     if (p.texto) s += `<text x="60" y="117" text-anchor="middle" font-size="7" font-weight="bold" font-family="sans-serif" fill="#1d2340">NEW YORK</text>`;
     if (p.canguro) s += trazo('M45 137L75 141', '#15151a', 9);
@@ -74,7 +84,8 @@
       s += forma('M26 32L48 24 60 30 72 24 94 32 76 42 60 46 44 42Z', '#fff');
       s += forma('M40 20l10 2-6 4ZM80 20l-10 2 6 4ZM55 41h10l-5 6Z', '#222');
     }
-    return `<svg viewBox="0 -22 120 214" aria-hidden="true">${s}</svg>`;
+    const alto = Number(p.alto) || 1;
+    return `<svg viewBox="0 -22 120 214" aria-hidden="true"><g transform="translate(60 189) scale(${alto}) translate(-60 -189)">${s}</g></svg>`;
   }
 
   window.crearAvatares = (personas) => {
@@ -109,6 +120,10 @@
 
   // Fondos disponibles para el grupo de cada página
   window.FONDOS = {
+    fiesta: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path d="M30 62q-8 14 2 26t-2 26" fill="none" stroke="#ddd" stroke-width="1"/><ellipse cx="30" cy="40" rx="18" ry="23" fill="#f3a6b8"/><path d="M290 62q-8 14 2 26t-2 26" fill="none" stroke="#ddd" stroke-width="1"/><ellipse cx="290" cy="40" rx="18" ry="23" fill="#f3a6b8"/><circle cx="70" cy="38" r="4" fill="#f3a6b8"/><circle cx="88" cy="24" r="4" fill="#f3a6b8"/><circle cx="110" cy="14" r="4" fill="#f3a6b8"/><circle cx="135" cy="8" r="4" fill="#f3a6b8"/><circle cx="160" cy="6" r="4" fill="#f3a6b8"/><circle cx="185" cy="8" r="4" fill="#f3a6b8"/><circle cx="210" cy="14" r="4" fill="#f3a6b8"/><circle cx="232" cy="24" r="4" fill="#f3a6b8"/><circle cx="250" cy="38" r="4" fill="#f3a6b8"/>
+      <text x="160" y="62" text-anchor="middle" font-family="cursive" font-size="44" font-weight="bold" fill="#d99b7c">2027</text>
+    </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>
       <path d="M32 45V22h12v23ZM51 45V16h12v29ZM70 45V20h12v25ZM89 45V12h12v33ZM106 45V22h12v23ZM150 100V70h24v30ZM262 100V72h16v28Z"/></g>
