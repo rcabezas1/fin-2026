@@ -68,3 +68,8 @@ p { margin-bottom: 16px; }
 
 /* Fondos que se ven completos, sin quedar detrás del grupo */
 .escena .fondo.completo { margin: 0 auto 4px; width: 88%; }
+
+/* Portada: Edwin y Paula junto a los globos */
+.retrato { display: flex; align-items: flex-end; justify-content: center; margin-bottom: 24px; }
+.portada .retrato .avatares { flex: 0 0 48%; margin: 0; }
+.retrato .globos { width: 52%; max-width: 250px; overflow: visible; }

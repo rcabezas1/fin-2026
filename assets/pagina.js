@@ -16,7 +16,10 @@
   // Portada
   const portada = el('section', 'portada');
   const abrir = el('button', 'boton', 'Abrir mensaje ✨');
-  portada.append(crearAvatares(REMITENTES), el('p', 'sobre', 'Para'), el('h1', '', P.para), abrir);
+  const retrato = el('div', 'retrato');
+  retrato.innerHTML = GLOBOS_2027;
+  retrato.prepend(crearAvatares(REMITENTES));
+  portada.append(retrato, el('p', 'sobre', 'Para'), el('h1', '', P.para), abrir);
 
   // Carta
   const carta = el('section', 'carta');

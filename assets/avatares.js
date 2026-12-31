@@ -184,9 +184,19 @@
 
   // Quienes envían: aparecen en la portada de todas las páginas
   window.REMITENTES = [
-    { nombre: 'Edwin', piel: '#c98e68', ropa: '#17171c', pantalon: '#15151a', capa: true, zorro: true, gafas: true, perilla: true },
-    { nombre: 'Paula', piel: '#dfa985', ropa: '#1f9a55', pantalon: '#f4f2ee', zapatos: '#f1f1f1', peinado: 'largo', abrigo: true, bufanda: true, tiara: true }
+    { nombre: 'Edwin', piel: '#c98e68', ropa: '#a4a5a9', mangas: '#a4a5a9', pantalon: '#3a3b40', gafas: true, perilla: true },
+    { nombre: 'Paula', piel: '#dfa985', ropa: '#3b2620', mangas: '#3b2620', pantalon: '#1f2b47', zapatos: '#1b1b20', peinado: 'largo', collar: 'oro', reloj: true, alto: 0.97 }
   ];
+
+  // Globos dorados con el número 2027 (el 7 es el gigante)
+  const globoNumero = (d, w) => ['#9a7410', '#e0b21c', '#fff0a6'].map((c, i) =>
+    `<path d="${d}" fill="none" stroke="${c}" stroke-width="${[w + 3, w, w / 5][i]}" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+  window.GLOBOS_2027 = `<svg class="globos" viewBox="0 0 190 190" aria-label="2027" role="img">
+    ${globoNumero('M12 128q2-14 15-12q14 3 6 16L13 160h24', 11)}
+    ${globoNumero('M63 116c-19 0-19 44 0 44s19-44 0-44Z', 11)}
+    ${globoNumero('M88 128q2-14 15-12q14 3 6 16L89 160h24', 11)}
+    ${globoNumero('M106 40V30L172 26L136 170', 24)}
+  </svg>`;
 
   // Fondos disponibles para el grupo de cada página
   window.FONDOS = {
