@@ -84,6 +84,8 @@
     if (p.manchas) s += [[47,108],[56,120],[70,110],[65,130],[50,136],[73,124],[60,104]].map(([x, y]) => trazo(`M${x - 2} ${y}q2-3 4 0m-3 3h3`, '#111', 1.6)).join('');
     if (p.franja) s += forma('M42 122H78L77 143H43Z', color(p.franja, '#9a9a9a'));
     if (p.ombligo) s += forma('M43.5 127H76.5L77 137H43Z', piel);
+    if (p.peluche) s += trazo('M41 101Q50 94 54 103M79 101Q70 94 66 103', color(p.peluche, '#6e5326'), 9);
+    if (p.capota) s += trazo('M45 99Q60 112 75 99', '#2c2c34', 7) + trazo('M55 108v16M65 108v16', '#55555f', 1.5);
     if (p.corbata) s += forma('M57 99h6l2 26-5 6-5-6Z', color(p.corbata, '#6b2a6e'));
     if (p.estola) s += trazo('M49 98L48 140M71 98L72 140', '#b89a4a', 9) + trazo('M49 98L48 140M71 98L72 140', '#fbf3da', 6.5);
     if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
@@ -194,6 +196,9 @@
     campo: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <path d="M0 24L160 2 320 24v12L160 14 0 36Z" fill="#c9a26a"/><path d="M22 30h10v140H22ZM288 30h10v140h-10Z" fill="#c9a26a"/>
       <ellipse cx="75" cy="92" rx="16" ry="10" fill="#8fb573"/><ellipse cx="95" cy="78" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="115" cy="95" rx="16" ry="10" fill="#8fb573"/><ellipse cx="205" cy="90" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="228" cy="76" rx="16" ry="10" fill="#8fb573"/><ellipse cx="248" cy="94" rx="16" ry="10" fill="#6f9c5a"/><path d="M65 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="65" cy="48" rx="17" ry="21" fill="#e0ae2c"/><path d="M255 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="255" cy="48" rx="17" ry="21" fill="#e0ae2c"/>
+    </svg>`,
+    globo: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <ellipse cx="160" cy="78" rx="140" ry="76" fill="#c8264a"/><ellipse cx="160" cy="78" rx="120" ry="76" fill="#1f9a86"/><ellipse cx="160" cy="78" rx="100" ry="76" fill="#8cc63f"/><ellipse cx="160" cy="78" rx="78" ry="76" fill="#e8722c"/><ellipse cx="160" cy="78" rx="56" ry="76" fill="#d6337a"/><ellipse cx="160" cy="78" rx="34" ry="76" fill="#2b6cb8"/><ellipse cx="160" cy="78" rx="13" ry="76" fill="#f2c318"/><path d="M20 78h280M36 40h248M36 116h248" stroke="#1d2340" stroke-width="1" fill="none"/>
     </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>
