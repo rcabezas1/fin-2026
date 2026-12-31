@@ -65,6 +65,7 @@
   }
 
   carta.append(el('p', 'firma', 'Con cariño, ' + P.de));
+  if (P.mismoTamano) carta.classList.add('iguales');
   main.append(portada, carta);
 
   abrir.onclick = () => {
