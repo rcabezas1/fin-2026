@@ -53,3 +53,7 @@ p { margin-bottom: 16px; }
 
 /* Grupos grandes: nombres más pequeños para que quepan en el celular */
 .avatares.muchos .avatar { font-size: .72rem; }
+
+/* Segunda fila, delante del grupo */
+.escena .avatares.adelante { margin-top: 8px; align-items: flex-start; }
+.avatares.adelante .avatar { font-size: .72rem; line-height: 1.3; }

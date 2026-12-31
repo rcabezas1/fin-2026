@@ -29,6 +29,11 @@
     const grupo = crearAvatares(P.avatares);
     if (P.avatares.length > 6) grupo.classList.add('muchos');
     escena.append(grupo);
+    if (P.adelante?.length) {
+      const fila = crearAvatares(P.adelante);
+      fila.classList.add('adelante');
+      escena.append(fila);
+    }
     carta.append(escena);
   }
   P.mensaje.forEach(t => carta.append(el('p', '', t)));

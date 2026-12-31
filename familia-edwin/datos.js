@@ -18,5 +18,13 @@ window.PAGINA = {
     { nombre: "Paula", piel: "#dfa985", ropa: "#f7f4ee", chaqueta: "#c9bbaa", pantalon: "#2c4a6e", peinado: "largo", gafas: "claras", reloj: true, alto: 0.98 },
     { nombre: "Edwin", piel: "#c98e68", ropa: "#17171c", pantalon: "#2c4a6e", gafas: true, perilla: true, tatuaje: true, reloj: true, alto: 1.04 }
   ],
+  adelante: [
+    { nombre: "Alejandra", piel: "#e6b695", ropa: "#17171c", pantalon: "#8fb0d6", peinado: "largo", gafas: "claras", reloj: true },
+    { nombre: "Eli", piel: "#e8b795", pelo: "#3b2418", ropa: "#f9c9dc", falda: "#f2b8d0", pantalon: "#f4f2ee", zapatos: "#f4f2ee", peinado: "largo", mono: true, alto: 0.72 },
+    { nombre: "Sergio", piel: "#c98e68", ropa: "#1f2a48", pantalon: "#23262e", alto: 1.02 },
+    { nombre: "Henry", piel: "#cf9470", ropa: "#f5f5f5", chaqueta: "#c4b393", pantalon: "#2c4a6e", aro: true },
+    { nombre: "Sebastián", piel: "#c48a62", ropa: "#17171c", pantalon: "#2c4a6e", alto: 1.04 },
+    { nombre: "Daira", nuevoNombre: "María Magdalena", piel: "#dda582", pelo: "#2a1a14", ropa: "#d89aa6", pantalon: "#e8a8bc", zapatos: "#2a2a30", peinado: "largo" }
+  ],
   fotos: []
 };

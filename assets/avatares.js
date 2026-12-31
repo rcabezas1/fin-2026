@@ -124,6 +124,11 @@
       s += forma('M30 42Q32 12 60 14Q88 12 90 42Q60 32 30 42Z', g) + forma('M34 39Q60 30 86 39L82 45Q60 37 38 45Z', g);
     }
     if (p.aro) s += '<ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#f2b705" stroke-width="5"/><ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#fff3b0" stroke-width="1.5"/>';
+    if (p.falda) s += forma('M45 137h30L88 166Q60 173 32 166Z', color(p.falda, '#f2b8d0'));
+    if (p.mono) {
+      s += forma('M60 27Q34 4 32 22Q32 42 60 31ZM60 27Q86 4 88 22Q88 42 60 31Z', '#ee6fa8') + '<circle cx="60" cy="28" r="6" fill="#d9528d"/>';
+      s += [[40, 20], [46, 31], [80, 20], [74, 31]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="2.5" fill="#fff"/>`).join('');
+    }
     const alto = Number(p.alto) || 1;
     return `<svg viewBox="0 -22 120 214" aria-hidden="true"><g transform="translate(60 189) scale(${alto}) translate(-60 -189)">${s}</g></svg>`;
   }
@@ -134,11 +139,18 @@
     personas.forEach((p, i) => {
       const b = document.createElement('button');
       b.className = 'avatar';
-      b.setAttribute('aria-label', 'Hacer saltar a ' + (p.nombre || 'la persona ' + (i + 1)));
+      b.setAttribute('aria-label', 'Hacer saltar a ' + (p.nuevoNombre || p.nombre || 'la persona ' + (i + 1)));
       b.innerHTML = dibujar(p);
       if (p.nombre) {
         const nombre = document.createElement('span');
         nombre.textContent = p.nombre;
+        if (p.nuevoNombre) { // nombre tachado y el nuevo debajo
+          nombre.textContent = '';
+          const tachado = document.createElement('s'), nuevo = document.createElement('span');
+          tachado.textContent = p.nombre;
+          nuevo.textContent = p.nuevoNombre;
+          nombre.append(tachado, document.createElement('br'), nuevo);
+        }
         b.append(nombre);
       }
       b.onclick = () => {
