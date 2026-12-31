@@ -202,8 +202,11 @@
       <path d="M0 24L160 2 320 24v12L160 14 0 36Z" fill="#c9a26a"/><path d="M22 30h10v140H22ZM288 30h10v140h-10Z" fill="#c9a26a"/>
       <ellipse cx="75" cy="92" rx="16" ry="10" fill="#8fb573"/><ellipse cx="95" cy="78" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="115" cy="95" rx="16" ry="10" fill="#8fb573"/><ellipse cx="205" cy="90" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="228" cy="76" rx="16" ry="10" fill="#8fb573"/><ellipse cx="248" cy="94" rx="16" ry="10" fill="#6f9c5a"/><path d="M65 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="65" cy="48" rx="17" ry="21" fill="#e0ae2c"/><path d="M255 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="255" cy="48" rx="17" ry="21" fill="#e0ae2c"/>
     </svg>`,
-    globo: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-      <ellipse cx="160" cy="78" rx="140" ry="76" fill="#c8264a"/><ellipse cx="160" cy="78" rx="120" ry="76" fill="#1f9a86"/><ellipse cx="160" cy="78" rx="100" ry="76" fill="#8cc63f"/><ellipse cx="160" cy="78" rx="78" ry="76" fill="#e8722c"/><ellipse cx="160" cy="78" rx="56" ry="76" fill="#d6337a"/><ellipse cx="160" cy="78" rx="34" ry="76" fill="#2b6cb8"/><ellipse cx="160" cy="78" rx="13" ry="76" fill="#f2c318"/><path d="M20 78h280M36 40h248M36 116h248" stroke="#1d2340" stroke-width="1" fill="none"/>
+    globo: `<svg class="fondo completo" viewBox="0 0 320 196" aria-hidden="true">
+      <path d="M160 6C65 6 65 100 138 150H182C255 100 255 6 160 6Z" fill="#c8264a"/><path d="M160 6C78 6 78 100 141 150H179C242 100 242 6 160 6Z" fill="#1f9a86"/><path d="M160 6C92 6 92 100 144 150H176C228 100 228 6 160 6Z" fill="#8cc63f"/><path d="M160 6C106 6 106 100 147 150H173C214 100 214 6 160 6Z" fill="#e8722c"/><path d="M160 6C120 6 120 100 151 150H169C200 100 200 6 160 6Z" fill="#d6337a"/><path d="M160 6C134 6 134 100 154 150H166C186 100 186 6 160 6Z" fill="#2b6cb8"/><path d="M160 6C149 6 149 100 157 150H163C171 100 171 6 160 6Z" fill="#f2c318"/>
+      <path d="M138 150h44l-6 10h-32Z" fill="#2b6cb8"/>
+      <path d="M145 160l4 18M175 160l-4 18M160 160v18" stroke="#5a4630" stroke-width="1.5" fill="none"/>
+      <rect x="144" y="176" width="32" height="20" rx="4" fill="#a8743c"/><path d="M144 182h32M144 189h32M155 176v20M165 176v20" stroke="#7a5228" stroke-width="1"/>
     </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>
