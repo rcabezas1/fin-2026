@@ -81,6 +81,8 @@
       s += trazo('M43 142H77', '#2a2a2e', 5) + trazo('M50 143L44 162H57M70 143L76 162H63', '#3a3a40', 3);
       s += '<rect x="56" y="139" width="8" height="6" rx="1" fill="#e8722c"/>' + trazo('M42 185h11M67 185h11', '#a8c83c', 3);
     }
+    if (p.manchas) s += [[47,108],[56,120],[70,110],[65,130],[50,136],[73,124],[60,104]].map(([x, y]) => trazo(`M${x - 2} ${y}q2-3 4 0m-3 3h3`, '#111', 1.6)).join('');
+    if (p.franja) s += forma('M42 122H78L77 143H43Z', color(p.franja, '#9a9a9a'));
     if (p.bufanda) s += trazo('M49 94Q60 106 72 93', '#e0a526', 10) + trazo('M54 100L50 138', '#e0a526', 10) + trazo('M47 138v8M51 139v8', '#e0a526', 2);
     if (p.texto) s += `<text x="60" y="117" text-anchor="middle" font-size="7" font-weight="bold" font-family="sans-serif" fill="#1d2340">NEW YORK</text>`;
     if (p.canguro) s += trazo('M45 137L75 141', '#15151a', 9);
@@ -117,6 +119,11 @@
       s += forma('M26 32L48 24 60 30 72 24 94 32 76 42 60 46 44 42Z', '#fff');
       s += forma('M40 20l10 2-6 4ZM80 20l-10 2 6 4ZM55 41h10l-5 6Z', '#222');
     }
+    if (p.gorra) {
+      const g = color(p.gorra, '#6b2430');
+      s += forma('M30 42Q32 12 60 14Q88 12 90 42Q60 32 30 42Z', g) + forma('M34 39Q60 30 86 39L82 45Q60 37 38 45Z', g);
+    }
+    if (p.aro) s += '<ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#f2b705" stroke-width="5"/><ellipse cx="60" cy="6" rx="26" ry="7" fill="none" stroke="#fff3b0" stroke-width="1.5"/>';
     const alto = Number(p.alto) || 1;
     return `<svg viewBox="0 -22 120 214" aria-hidden="true"><g transform="translate(60 189) scale(${alto}) translate(-60 -189)">${s}</g></svg>`;
   }
@@ -161,6 +168,10 @@
       <rect width="320" height="170" rx="14" fill="#f2c318"/>
       <path d="M0 62h320v10H0Z" fill="#d6362f"/><path d="M62 0h18l90 170h-18ZM190 170l130-78v18l-100 60Z" fill="#3558a8"/>
       <ellipse cx="30" cy="30" rx="7" ry="5" fill="#8e2f6e" transform="rotate(-15 30 30)"/><ellipse cx="55" cy="95" rx="7" ry="5" fill="#e8722c" transform="rotate(-20 55 95)"/><ellipse cx="80" cy="45" rx="7" ry="5" fill="#2f9e55" transform="rotate(-25 80 45)"/><ellipse cx="105" cy="120" rx="7" ry="5" fill="#fff" transform="rotate(-30 105 120)"/><ellipse cx="125" cy="25" rx="7" ry="5" fill="#c02b4a" transform="rotate(20 125 25)"/><ellipse cx="150" cy="80" rx="7" ry="5" fill="#e8722c" transform="rotate(15 150 80)"/><ellipse cx="178" cy="40" rx="7" ry="5" fill="#8e2f6e" transform="rotate(31 178 40)"/><ellipse cx="205" cy="110" rx="7" ry="5" fill="#2f9e55" transform="rotate(40 205 110)"/><ellipse cx="232" cy="28" rx="7" ry="5" fill="#222" transform="rotate(-41 232 28)"/><ellipse cx="255" cy="88" rx="7" ry="5" fill="#c02b4a" transform="rotate(30 255 88)"/><ellipse cx="282" cy="50" rx="7" ry="5" fill="#fff" transform="rotate(39 282 50)"/><ellipse cx="296" cy="120" rx="7" ry="5" fill="#8e2f6e" transform="rotate(-43 296 120)"/><ellipse cx="40" cy="135" rx="7" ry="5" fill="#2f9e55" transform="rotate(-35 40 135)"/><ellipse cx="250" cy="140" rx="7" ry="5" fill="#222" transform="rotate(-5 250 140)"/>
+    </svg>`,
+    campo: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+      <path d="M0 24L160 2 320 24v12L160 14 0 36Z" fill="#c9a26a"/><path d="M22 30h10v140H22ZM288 30h10v140h-10Z" fill="#c9a26a"/>
+      <ellipse cx="75" cy="92" rx="16" ry="10" fill="#8fb573"/><ellipse cx="95" cy="78" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="115" cy="95" rx="16" ry="10" fill="#8fb573"/><ellipse cx="205" cy="90" rx="16" ry="10" fill="#6f9c5a"/><ellipse cx="228" cy="76" rx="16" ry="10" fill="#8fb573"/><ellipse cx="248" cy="94" rx="16" ry="10" fill="#6f9c5a"/><path d="M65 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="65" cy="48" rx="17" ry="21" fill="#e0ae2c"/><path d="M255 68q-8 14 2 24t-2 22" fill="none" stroke="#9a8378"/><ellipse cx="255" cy="48" rx="17" ry="21" fill="#e0ae2c"/>
     </svg>`,
     alcazar: `<svg class="fondo" viewBox="0 0 320 170" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <g fill="#cdb083"><path d="M30 170V45h90v125ZM120 170V100h170v70Z"/>

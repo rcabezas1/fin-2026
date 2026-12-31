@@ -26,7 +26,9 @@
   if (P.avatares?.length) {
     const escena = el('div', 'escena');
     if (FONDOS[P.fondo]) escena.innerHTML = FONDOS[P.fondo];
-    escena.append(crearAvatares(P.avatares));
+    const grupo = crearAvatares(P.avatares);
+    if (P.avatares.length > 6) grupo.classList.add('muchos');
+    escena.append(grupo);
     carta.append(escena);
   }
   P.mensaje.forEach(t => carta.append(el('p', '', t)));
